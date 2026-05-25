@@ -1,0 +1,16 @@
+{
+  "name": "html-to-pptx",
+  "version": "1.0.0",
+  "description": "Convert custom-designed HTML slide decks into fully editable PowerPoint files using pptxgenjs",
+  "keywords": ["pptx", "powerpoint", "presentation", "html", "slides", "pptxgenjs"],
+  "license": "MIT",
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  },
+  "scripts": {
+    "example": "node examples/build-script.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

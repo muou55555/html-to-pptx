@@ -1,0 +1,10 @@
+node_modules/
+*.pptx
+*.pdf
+gradient_bg.png
+scrim.png
+footer_scrim.png
+slide-*.jpg
+__pycache__/
+*.pyc
+.DS_Store
